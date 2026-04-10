@@ -11,63 +11,58 @@ export default function SarvistaHomepage() {
 
   // ✅ filename mapping
   const imageMap = {
-    "Fermentation Booster Enzyme": "FBE.PNG",
-    "Active Dry Yeast": "ADY.PNG",
-    "Molasses Storage Enzyme": "MSE.PNG",
-    "Condensate Water Recycler Enzyme": "CWR.PNG",
-    "Cane Juice / Syrup Fermentation Enzyme": "CSF.PNG",
-    "High Temp Bacterial Alpha Amylase": "HTBAA.PNG",
-    "Glucoamylase Liquid Enzyme": "GLE.PNG",
+    "Fermentation Booster Enzyme": "FBE.png",
+    "Active Dry Yeast": "ADY.png",
+    "Molasses Storage Enzyme": "MSE.png",
+    "Condensate Water Recycler Enzyme": "CWR.png",
+    "Cane Juice / Syrup Fermentation Enzyme": "CSF.png",
+    "High Temp Bacterial Alpha Amylase": "HTBAA.png",
+    "Glucoamylase Liquid Enzyme": "GLE.png",
   };
 
   return (
     <main className="min-h-screen bg-white text-slate-800">
 
+      {/* ✅ PROFESSIONAL NAVBAR HEADER */}
+      <header className="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+        <div className="max-w-7xl mx-auto px-6 py-3 flex items-center gap-4">
+
+          {/* LOGO */}
+          <img
+            src="/logo.png"
+            alt="Sarvista Logo"
+            className="h-16 w-auto object-contain"
+          />
+
+          {/* COMPANY NAME */}
+          <div className="flex flex-col">
+            <span className="text-lg font-bold tracking-tight">
+              Sarvista Overseas Pvt. Ltd.
+            </span>
+            <span className="text-xs text-slate-500">
+              Enzyme & Fermentation Solutions
+            </span>
+          </div>
+
+        </div>
+      </header>
+
       {/* HERO SECTION */}
       <section className="bg-gradient-to-r from-blue-50 to-green-50 py-20">
         <div className="max-w-7xl mx-auto px-6">
-          <h1 className="text-5xl font-bold tracking-tight">
+
+          <h1 className="text-5xl font-bold tracking-tight mt-6">
             Sarvista Overseas Private Limited
           </h1>
+
           <p className="mt-6 text-lg max-w-3xl leading-8">
             We, at Sarvista Overseas Private Limited, understand the needs and demands of the fermentation industry. So, we have chosen only selective products from the market which can help develop and refine enzyme-and enzymatic solutions that meet and surpass industry benchmarks.
           </p>
 
           <p className="mt-4 text-base text-slate-600">
-            Our fermentation portfolio comprises of diverse applications across multiple sectors. From optimizing alcohol production and enhancing beverage fermentation to fostering waste-water recycling through enzymatic breakdown, our solutions focus on efficiency and environmental responsibility. 
+            Our fermentation portfolio comprises of diverse applications across multiple sectors...
           </p>
 
-          <p className="mt-4 text-base text-slate-600">
-            Our Solutions
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            Starch Conversion - Enzymes are used to convert starch to dextrin to fermentable sugars.
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            Alcohol Production Yeast - Yeast is crucial for alcoholic fermentation. It converts sugars into alcohol and carbon dioxide in processes like brewing, winemaking, and ethanol/alcohol production.
-
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            Microbial Contamination - Enzymes reduce the microbial contamination in the system by its lysing activity which reduces the Volatile Acidity thereby enabling smooth fermentation process.
-
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            Condensate Water Treatment - Enzymes can be employed in the recycling of condensate water for use in the process of ethanol.
-
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            Defoamer - Surface Tension reducer and Foam controller
-
-          </p>
-
-          <p className="mt-4 text-base text-slate-600">
-            We have an array of enzymes that facilitate the breakdown of complex substances into simpler compounds, aiding in the conversion of raw materials into desired products such as biofuels, alcoholic beverages, pharmaceuticals, and organic acids. Enzymes help optimize fermentation by enhancing yields, improving product quality, and reducing process times, making them indispensable tools in biotechnological applications.
-          </p>
         </div>
       </section>
 
@@ -85,7 +80,6 @@ export default function SarvistaHomepage() {
               className="rounded-2xl border p-6 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
             >
 
-              {/* ✅ PORTRAIT IMAGE FIX (IMPORTANT) */}
               <div className="w-full h-72 overflow-hidden rounded-xl bg-white flex items-center justify-center">
                 <img
                   src={`/images/${imageMap[product as keyof typeof imageMap]}`}
